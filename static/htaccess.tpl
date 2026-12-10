@@ -33,6 +33,8 @@ RewriteCond %{QUERY_STRING} !rest_route=
 RewriteRule ^index\.php$ / [R=301,L]
 
 # 2-3) مقالات ووردبريس القديمة -> روابط المدونة الجديدة (تتولد تلقائياً من content/posts)
+# مقالات محذوفة: توجيه دائم
+RewriteRule ^blog/quick-30-minute-saudi-meals/?$ /blog/rice-types-cooking-guide/ [R=301,L,NC]
 {{REDIRECTS}}
 
 # 4) صفحات وأقسام ووردبريس القديمة
