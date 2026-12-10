@@ -6,8 +6,8 @@ date: '2026-11-23 09:00:00'
 modified: '2026-11-23 09:00:00'
 category: نصائح وأدلة تسوق
 description: 'دليل عملي لأنواع الأرز في السوبرماركت: البسمتي والمزة والسيلا والكالروز والمصري، واستخدام كل نوع في الكبسة والمندي والمحاشي، مع نسب الماء وطرق الحفظ.'
-cover: /assets/img/hero.jpg
-cover_alt: 'بوينت ماركت'
+cover: /assets/img/rice-types-cooking-guide.webp
+cover_alt: 'أنواع الأرز وقدر أرز مطبوخ'
 focus_keyword: أنواع الأرز
 ---
 
