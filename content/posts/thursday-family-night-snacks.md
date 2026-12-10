@@ -6,8 +6,8 @@ date: '2026-11-26 09:00:00'
 modified: '2026-11-26 09:00:00'
 category: نصائح وأدلة تسوق
 description: 'أفكار سناكس لسهرة الخميس العائلية في البيت: مقرمشات، فشار بنكهات، صحون جبن وفواكه، وحلويات سريعة، مع قائمة مشتريات مرتبة وتنظيم بسيط للسهرة.'
-cover: /assets/img/hero.jpg
-cover_alt: 'بوينت ماركت'
+cover: /assets/img/thursday-family-night-snacks.webp
+cover_alt: 'سناكس سهرة الخميس العائلية في البيت'
 focus_keyword: سناكس السهرة
 ---
 
